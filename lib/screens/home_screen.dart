@@ -8,7 +8,6 @@ import 'code_screen.dart';
 import 'comms_screen.dart';
 import 'device_control_screen.dart';
 import 'bt_tether_screen.dart';
-import 'recorder_screen.dart';
 import 'can_bus_screen.dart';
 import 'aftermarket_hu_screen.dart';
 
@@ -28,7 +27,6 @@ final List<_MenuItem> kHomeMenu = [
   _MenuItem(icon: Icons.device_hub, label: 'DEVICE CONNECTIONS', color: const Color(0xFFFFEA00), builder: () => const CommsScreen()),
   _MenuItem(icon: Icons.headphones, label: 'DEVICE CONTROL', color: const Color(0xFFE040FB), builder: () => const DeviceControlScreen()),
   _MenuItem(icon: Icons.wifi_tethering, label: 'BT INTERNET / TETHER', color: const Color(0xFF18FFFF), builder: () => const BtTetherScreen()),
-  _MenuItem(icon: Icons.radio_button_checked, label: 'CHANNEL RECORDER', color: const Color(0xFFFF5252), builder: () => const RecorderScreen()),
   _MenuItem(icon: Icons.cable, label: 'CAN / OBD GATEWAY', color: const Color(0xFF69F0AE), builder: () => const CanBusScreen()),
   _MenuItem(icon: Icons.speaker_group, label: 'AFTERMARKET HU / CAN', color: const Color(0xFFB2FF59), builder: () => const AftermarketHuScreen()),
 ];

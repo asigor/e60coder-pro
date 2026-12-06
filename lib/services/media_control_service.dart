@@ -4,7 +4,7 @@ import 'package:flutter/foundation.dart';
 class MediaControlService extends ChangeNotifier {
   String? deviceName;
   String? deviceId;
-  String primaryType;
+  String primaryType = 'Audio / media';
 
   bool isPlaying = false;
   double volume = 0.7;
